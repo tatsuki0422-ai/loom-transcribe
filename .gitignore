@@ -1,0 +1,4 @@
+.DS_Store
+loom_transcripts/
+__pycache__/
+*.pyc
